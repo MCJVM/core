@@ -172,7 +172,12 @@ class McjvmCore {
       options.dataDir || homeEnv || fileCfg.dataDir || getDefaultDataDir(this.appName);
 
     this.dataDir = path.resolve(rawDataDir);
-    this.extraLinkDir = options.extraLinkDir || fileCfg.extraLinkDir || null;
+    this.extraLinkDir =
+      options.extraLinkDir ||
+      fileCfg.extraLinkDir ||
+      fileCfg.serverDir ||
+      fileCfg.clientDir ||
+      null;
     this.manifestUrl = options.manifestUrl || fileCfg.manifestUrl || MANIFEST_URL;
 
     this.versionsDir = path.join(this.dataDir, "versions");
