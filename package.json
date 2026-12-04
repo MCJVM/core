@@ -1,0 +1,27 @@
+{
+  "name": "@mcjvm/core",
+  "version": "1.0.0",
+  "description": "Shared Minecraft version-manager core used by msvm and mcvm",
+  "keywords": [
+    "minecraft",
+    "java",
+    "version",
+    "manager"
+  ],
+  "license": "Unlicense",
+  "author": "sandro dvalashvili",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
