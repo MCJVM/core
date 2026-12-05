@@ -10,6 +10,14 @@
   ],
   "license": "Unlicense",
   "author": "sandro dvalashvili",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MCJVM/core.git"
+  },
+  "homepage": "https://github.com/MCJVM/core",
+  "bugs": {
+    "url": "https://github.com/MCJVM/core/issues"
+  },
   "type": "module",
   "main": "index.js",
   "exports": {
